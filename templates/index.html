@@ -14,31 +14,87 @@
         <h2>Featured: Anime Character Showcase</h2>
         <p class="section-sub">A fun side project exploring HTML/CSS through character pages.</p>
 
-        <div class="grid">
-            <a href="{{ url_for('anime_character', character='luffy') }}" class="card">
-                <h3>Luffy</h3>
+        <div class="grid anime-grid">
+            <a href="{{ url_for('anime_character', character='luffy') }}" class="card anime-showcase-card" data-character="luffy">
+                <div class="anime-card-thumb">
+                    <img src="{{ url_for('static', filename='images/luffy.jpg') }}" alt="Luffy" loading="lazy">
+                    <span class="anime-badge">One Piece</span>
+                </div>
+                <div class="anime-card-info">
+                    <h3>Monkey D. Luffy</h3>
+                    <span class="explore-hint">Explore Profile →</span>
+                </div>
             </a>
-            <a href="{{ url_for('anime_character', character='ichigo') }}" class="card">
-                <h3>Ichigo</h3>
+            <a href="{{ url_for('anime_character', character='ichigo') }}" class="card anime-showcase-card" data-character="ichigo">
+                <div class="anime-card-thumb">
+                    <img src="{{ url_for('static', filename='images/ichigo.jpg') }}" alt="Ichigo" loading="lazy">
+                    <span class="anime-badge">Bleach</span>
+                </div>
+                <div class="anime-card-info">
+                    <h3>Ichigo Kurosaki</h3>
+                    <span class="explore-hint">Explore Profile →</span>
+                </div>
             </a>
-            <a href="{{ url_for('anime_character', character='eren') }}" class="card">
-                <h3>Eren</h3>
+            <a href="{{ url_for('anime_character', character='eren') }}" class="card anime-showcase-card" data-character="eren">
+                <div class="anime-card-thumb">
+                    <img src="{{ url_for('static', filename='images/eren.jpg') }}" alt="Eren" loading="lazy">
+                    <span class="anime-badge">Attack on Titan</span>
+                </div>
+                <div class="anime-card-info">
+                    <h3>Eren Yeager</h3>
+                    <span class="explore-hint">Explore Profile →</span>
+                </div>
             </a>
-            <a href="{{ url_for('anime_character', character='gojo') }}" class="card">
-                <h3>Gojo</h3>
+            <a href="{{ url_for('anime_character', character='gojo') }}" class="card anime-showcase-card" data-character="gojo">
+                <div class="anime-card-thumb">
+                    <img src="{{ url_for('static', filename='images/gojo.jpg') }}" alt="Gojo" loading="lazy">
+                    <span class="anime-badge">Jujutsu Kaisen</span>
+                </div>
+                <div class="anime-card-info">
+                    <h3>Satoru Gojo</h3>
+                    <span class="explore-hint">Explore Profile →</span>
+                </div>
             </a>
-            <a href="{{ url_for('anime_character', character='goku') }}" class="card">
-                <h3>Goku</h3>
+            <a href="{{ url_for('anime_character', character='goku') }}" class="card anime-showcase-card" data-character="goku">
+                <div class="anime-card-thumb">
+                    <img src="{{ url_for('static', filename='images/goku.jpg') }}" alt="Goku" loading="lazy">
+                    <span class="anime-badge">Dragon Ball</span>
+                </div>
+                <div class="anime-card-info">
+                    <h3>Son Goku</h3>
+                    <span class="explore-hint">Explore Profile →</span>
+                </div>
             </a>
-            <a href="{{ url_for('anime_character', character='naruto') }}" class="card">
-                <h3>Naruto</h3>
+            <a href="{{ url_for('anime_character', character='naruto') }}" class="card anime-showcase-card" data-character="naruto">
+                <div class="anime-card-thumb">
+                    <img src="{{ url_for('static', filename='images/naruto.jpg') }}" alt="Naruto" loading="lazy">
+                    <span class="anime-badge">Naruto</span>
+                </div>
+                <div class="anime-card-info">
+                    <h3>Naruto Uzumaki</h3>
+                    <span class="explore-hint">Explore Profile →</span>
+                </div>
             </a>
-            <a href="{{ url_for('anime_character', character='thorfinn') }}" class="card">
-                <h3>Thorfinn</h3>
+            <a href="{{ url_for('anime_character', character='thorfinn') }}" class="card anime-showcase-card" data-character="thorfinn">
+                <div class="anime-card-thumb">
+                    <img src="{{ url_for('static', filename='images/thorfinn.jpg') }}" alt="Thorfinn" loading="lazy">
+                    <span class="anime-badge">Vinland Saga</span>
+                </div>
+                <div class="anime-card-info">
+                    <h3>Thorfinn</h3>
+                    <span class="explore-hint">Explore Profile →</span>
+                </div>
             </a>
-            <a href="{{ url_for('anime_character', character='subaru') }}" class="card">
-    <h3>Subaru</h3>
-</a>
+            <a href="{{ url_for('anime_character', character='subaru') }}" class="card anime-showcase-card" data-character="subaru">
+                <div class="anime-card-thumb">
+                    <img src="{{ url_for('static', filename='images/subaru.jpg') }}" alt="Subaru" loading="lazy">
+                    <span class="anime-badge">Re:Zero</span>
+                </div>
+                <div class="anime-card-info">
+                    <h3>Subaru Natsuki</h3>
+                    <span class="explore-hint">Explore Profile →</span>
+                </div>
+            </a>
         </div>
     </section>
 

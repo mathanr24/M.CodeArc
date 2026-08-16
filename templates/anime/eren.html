@@ -1,31 +1,64 @@
 {% extends "base.html" %}
 
-{% block title %}Eren | Anime Showcase{% endblock %}
+{% block title %}{{ char.name }} | Anime Showcase{% endblock %}
 
 {% block content %}
 
     <section class="character-page">
+        <!-- Top Profile Card -->
         <div class="character-hero">
-            <img src="{{ url_for('static', filename='images/eren.jpg') }}"
-     alt="Eren Yeager"
-     class="character-img">
+            <div class="character-img-wrapper">
+                <img src="{{ url_for('static', filename=char.image) }}" alt="{{ char.name }}" class="character-img">
+            </div>
             <div class="character-info">
-                <h1>Eren Yeager</h1>
-                <p class="character-anime">Attack on Titan</p>
-                <p class="character-desc">
-                    Eren's journey from a boy who swore to destroy all Titans to one of
-                    the most complex protagonists in anime history is one of the medium's
-                    most talked-about character arcs.
-                </p>
-                <div class="character-tags">
-                    <span class="tag">Titan Shifter</span>
-                    <span class="tag">Protagonist</span>
-                    <span class="tag">Anti-Hero</span>
+                <h1 class="character-title animate-item">{{ char.name }}</h1>
+                <p class="character-anime animate-item">{{ char.anime }}</p>
+                <p class="character-desc animate-item">{{ char.desc }}</p>
+                <div class="character-tags animate-item">
+                    {% for tag in char.tags %}
+                    <span class="tag">{{ tag }}</span>
+                    {% endfor %}
                 </div>
             </div>
         </div>
 
-        <a href="{{ url_for('index') }}" class="btn back-btn">← Back to Home</a>
+        <!-- Full-Width Cinematic Local Video Section Below -->
+        <div class="character-video-section">
+            <div class="video-header">
+                <div class="video-badge">🎬 Featured Highlight Moment</div>
+                <h2>{{ char.video_title }}</h2>
+                <p class="video-desc">{{ char.video_desc }}</p>
+            </div>
+            <div class="video-player-container">
+                <div class="video-player-frame local-video-frame">
+                    <video 
+                        controls 
+                        autoplay 
+                        loop 
+                        muted 
+                        playsinline 
+                        preload="metadata"
+                        poster="{{ url_for('static', filename=char.image) }}"
+                        class="anime-local-video">
+                        <source src="{{ url_for('static', filename=char.video_file) }}" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Quick Switch Navigation -->
+        <div class="character-nav-bar">
+            <a href="{{ url_for('anime_character', character=prev_char.id) }}" class="btn nav-prev-btn">
+                ← Prev: {{ prev_char.name }}
+            </a>
+            <a href="{{ url_for('index') }}" class="btn nav-home-btn">
+                ⊞ Back to Showcase
+            </a>
+            <a href="{{ url_for('anime_character', character=next_char.id) }}" class="btn nav-next-btn">
+                Next: {{ next_char.name }} →
+            </a>
+        </div>
     </section>
 
 {% endblock %}
