@@ -1,7 +1,4 @@
- Here is a README.md tailored to the exact structure, routes, and features in mathanr24/M.CodeArc
-  https://github.com/mathanr24/M.CodeArc:
-
-    # M.CodeArc
+# M.CodeArc
 
     A personal developer portfolio and interactive **Anime Character Showcase** web application built with
     **Python**, **Flask**, **HTML/CSS**, and **JavaScript**.
